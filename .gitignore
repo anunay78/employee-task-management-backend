@@ -1,0 +1,8 @@
+# For ignore Node modules
+node_modules/
+
+# For ignore Environment files
+# .env
+
+# For ignore Package Lock
+package-lock.json
